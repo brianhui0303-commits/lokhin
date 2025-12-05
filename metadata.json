@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 東京遊行",
+  "description": "A cute, iPhone-optimized travel itinerary app for Tokyo with itinerary management, budget tracking, and maps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
